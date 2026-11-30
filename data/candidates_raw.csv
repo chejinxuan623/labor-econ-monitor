@@ -1,9 +1,7 @@
 ﻿title,authors,doi,source,publication_date,url,version_type
-Earnings Instability,Peter Ganong;Pascal Noel;Christina Patterson;Joseph Vavra;Alexander Weinberg,10.1093/qje/qjag059,The Quarterly Journal of Economics,2026-11-17,https://doi.org/10.1093/qje/qjag059,Published
-Labor Market Tightness and the Reversal of Inequality Trends in Germany,Christian Dustmann;Martin Friedrich;Carl Gergs;Uta Schönberg,10.1093/qje/qjag057,The Quarterly Journal of Economics,2026-11-11,https://doi.org/10.1093/qje/qjag057,Published
-Channeled Attention and Stable Errors,Tristan Gagnon-Bartsch;Matthew Rabin;Joshua Schwartzstein,10.1093/qje/qjag055,The Quarterly Journal of Economics,2026-11-10,https://doi.org/10.1093/qje/qjag055,Published
-"When Insurers Exit: Climate Losses, Fragile Insurers, and Mortgage Markets",Parinitha Sastry;Ishita Sen;Ana-Maria Tenekedjieva,10.1093/qje/qjag053,The Quarterly Journal of Economics,2026-11-10,https://doi.org/10.1093/qje/qjag053,Published
-Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data,Pierre-Loup Beauregard;Thomas Lemieux;Derek Messacar;Raffaele Saggio,10.1093/qje/qjag054,The Quarterly Journal of Economics,2026-11-05,https://doi.org/10.1093/qje/qjag054,Published
+Who Values Democracy?,Max Miller,10.1086/743899,Journal of Political Economy,2026-11-24,https://doi.org/10.1086/743899,Published
+Not Learning from Others,John J. Conlon;Malavika Mani;Gautam Rao;Matthew Ridley;Frank Schilbach,10.1086/743914,Journal of Political Economy,2026-11-24,https://doi.org/10.1086/743914,Published
+The Economic Dynamics of City Structure: Evidence from Hiroshima’s Recovery,Kohei Takeda;Atsushi Yamagishi,10.1086/743334,Journal of Political Economy,2026-11-24,https://doi.org/10.1086/743334,Published
 Deterrence or Backlash? Arrests and the Dynamics of Domestic Violence,Sofia Amaral;Gordon B. Dahl;Timo Hener;Victoria Kaiser;Helmut Rainer,10.1086/745091,Journal of Political Economy,2026-11-20,https://doi.org/10.1086/745091,Published
 Intermediate Input Prices and the Labor Share,Juanma Castro-Vincenzi;Benny Kleinman,10.1086/745092,Journal of Political Economy,2026-11-19,https://doi.org/10.1086/745092,Published
 How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis,Thomas G. Wollmann,10.1086/743329,Journal of Political Economy,2026-11-19,https://doi.org/10.1086/743329,Published
@@ -23,34 +21,39 @@ Determinacy and Large-Scale Solutions in the Sequence Space,Adrien Auclert;Evan 
 Approximating Transition Dynamics with Discrete Choice,Anmol Bhandari;David Evans;Ellen McGratten,10.1086/744937,Journal of Political Economy Macroeconomics,2026-11-13,https://doi.org/10.1086/744937,Published
 Redistribution Within and Across Borders: The Fiscal Response to an Energy Shock,Christian Bayer;Alexander Kriwoluzky;Gernot Mueller;Fabian Seyrich,10.1086/744918,Journal of Political Economy Macroeconomics,2026-11-11,https://doi.org/10.1086/744918,Published
 Using Machine Learning to Compute Constrained Optimal Carbon Tax Rules,Felix Kubler;Simon Scheidegger;Oliver Surbeck,10.1086/744917,Journal of Political Economy Macroeconomics,2026-11-11,https://doi.org/10.1086/744917,Published
-How Will the 340B Rebate Model Pilot Affect Covered Entity Finances? -- by Charles J. Courtemanche,,,NBER,,https://www.nber.org/papers/w36006#fromrss,WP
-"Horizontal Equity of Taxation: Citizen Beliefs and Policy Preferences -- by Pierre Bachas, Christopher A. Hoy, Anders Jensen, Mahvish Shaukat",,,NBER,,https://www.nber.org/papers/w36007#fromrss,WP
-"Monetary policy in a Phelps–Winter Economy -- by Bruce C. Greenwald, Joseph E. Stiglitz",,,NBER,,https://www.nber.org/papers/w36008#fromrss,WP
-"Measuring the Impact of Impact Measurement -- by Emanuele Colonnelli, Timothy McQuade, Natalia Rigol, Benjamin N. Roth",,,NBER,,https://www.nber.org/papers/w36009#fromrss,WP
-"Gambling for Goals -- by Costas Arkolakis, Spencer Y. Kwon, Dominic Russel, Claire Shi, Hyunjoo Yang",,,NBER,,https://www.nber.org/papers/w36010#fromrss,WP
-"Investment and Governance: Through The Lens of Sustainability -- by Jitendra Aswani, Roberto Rigobon",,,NBER,,https://www.nber.org/papers/w36011#fromrss,WP
-"Last-Mile Delivery and the Future of Aid -- by Erika Deserranno, Andrea Guariso, Nancy Qian",,,NBER,,https://www.nber.org/papers/w36012#fromrss,WP
-"Irregular Demand: The Anti-Compromise Effect in the Field -- by Nicola Gennaioli, John A. List, Matthias Rodemeier, Gregory K. Sun",,,NBER,,https://www.nber.org/papers/w36013#fromrss,WP
-The Labor Market Impact of Temporary High-Skill Immigration Programs -- by George J. Borjas,,,NBER,,https://www.nber.org/papers/w36014#fromrss,WP
-"Education and Gender Voting Polarization: The Effect of Compulsory Schooling on Sex-Based Preferences for the Democratic and Republican Parties -- by Philip DeCicca, Harry Krashinsky, Erik T. Nesson",,,NBER,,https://www.nber.org/papers/w36015#fromrss,WP
-"An Odd Approximation of Inflation for State Dependent Pricing Models -- by Luca Gagliardone, Mark Gertler, Simone Lenzu, Joris Tielens, Al-Mahdi Ebsim",,,NBER,,https://www.nber.org/papers/w36016#fromrss,WP
-fereg: Fast High-Dimensional Fixed-Effects Regressions in Stata -- by Johannes F. Schmieder,,,NBER,,https://www.nber.org/papers/w36017#fromrss,WP
-"Decoding Success: Phonics-based Instruction and Student Achievement -- by Alex Hollingsworth, Alberto Ortega, Nikolaos Zirogiannis",,,NBER,,https://www.nber.org/papers/w36018#fromrss,WP
-"Economics of Mental Health -- by Janet Currie, N. Meltem Daysal",,,NBER,,https://www.nber.org/papers/w36019#fromrss,WP
-"The Effects of Years of Health Insurance on the Health of Older Adults -- by Yu Liu, Kevin Callison, Robert Kaestner",,,NBER,,https://www.nber.org/papers/w36020#fromrss,WP
-"Impacts of AI in Higher Education: A Panel Survey of Undergraduates -- by Bruce Sacerdote, Mason Parris-Bacon",,,NBER,,https://www.nber.org/papers/w36021#fromrss,WP
-"The Last Arbitrage? Capital Flows, Development, and Infrastructure as an Asset Class -- by Anusha Chari, Monroe Gamble, Peter Blair Henry",,,NBER,,https://www.nber.org/papers/w36022#fromrss,WP
-"The Role of Parental Beliefs and Public Policies in Financing Higher Education: An Experimental Study -- by Francesco Agostinelli, Guglielmo Briscese, Giovanni M. Topa",,,NBER,,https://www.nber.org/papers/w36023#fromrss,WP
-"Aging and Structural Change: Cost Disease in the Care Sector -- by Nick Pretnar, Finn Kydland, Tonya Y. Kydland",,,NBER,,https://www.nber.org/papers/w36024#fromrss,WP
-"The Health Effects of Eating Red Meat: A Natural Experiment in Alpha-Gal Syndrome -- by Vishal Patel, Christopher M. Worsham, Michael Liu-Hass, Anupam Jena",,,NBER,,https://www.nber.org/papers/w36025#fromrss,WP
-"Crime on ICE: Local Police Behavior and Immigration Enforcement in the United States -- by John J. Donohue, Tai Markman, Eric A. Baldwin",,,NBER,,https://www.nber.org/papers/w36026#fromrss,WP
-"Federal Eminent Domain and Interstate Energy Infrastructure: Evidence from History -- by Zachary Liscow, Joseph S. Shapiro, Heidi L. Williams",,,NBER,,https://www.nber.org/papers/w36027#fromrss,WP
-"Crash Injuries and Fatalities in the United States Following Standardization of Automatic Emergency Braking -- by Vishal Patel, Christopher M. Worsham, Michael Liu-Hass, Thomas Tsai, Anupam Jena",,,NBER,,https://www.nber.org/papers/w36028#fromrss,WP
-"Childhood Learning and Adult Earnings in Four LMIC Cohorts -- by Jishnu Das, Yash Dhuldhoya, Marta Favara, Amory Gethin, Alan Sánchez, Abhijeet Singh",,,NBER,,https://www.nber.org/papers/w36029#fromrss,WP
-"Learn to Earn: The Long-Term Effects of Foundational Learning -- by Tahir Andrabi, Natalie Bau, Jishnu Das, Asim Ijaz Khwaja, Catherine Michaud-Leclerc",,,NBER,,https://www.nber.org/papers/w36030#fromrss,WP
-"A Blessing in Disguise: The Long-Term Effects of Childhood Exposure to the Boll Weevil on Old-Age Male Longevity -- by Hamid Noghanibehambari, Jason Fletcher",,,NBER,,https://www.nber.org/papers/w36031#fromrss,WP
-"Clouds of Credit: Mapping the Financial Web Behind AI Compute -- by Stijn Van Nieuwerburgh, Zijin Su",,,NBER,,https://www.nber.org/papers/w36032#fromrss,WP
-"Preconception Medicaid and Maternal and Infant Health: Evidence from Linked Administrative Data -- by Genna Campain, Sarah Miller, Petra Persson, Maya Rossin-Slater, Laura Wherry, Katlyn N. King",,,NBER,,https://www.nber.org/papers/w36033#fromrss,WP
-"The Recent and Impending Evolution of US Federal Support for State and Local Governments -- by Jeffrey Clemens, Anwita Mahajan",,,NBER,,https://www.nber.org/papers/w36034#fromrss,WP
-"Will AI Growth Reach the Developing World? -- by Daniel Björkegren, David Lagakos, Mitchell VanVuren",,,NBER,,https://www.nber.org/papers/w36035#fromrss,WP
-"How Does Capital Flow To Poor Countries? Evidence from Venture Capital and Private Equity -- by Emanuele Colonnelli, Marcio Cruz, Josh Lerner, Mariana Pereira-Lopez, Yuanchang Wei",,,NBER,,https://www.nber.org/papers/w36036#fromrss,WP
+"Juking the Stats: Policing, Misreporting, and Policy Evaluation",Michael Gibilisco;Carlo M Horz,10.1093/restud/rdag130,Review of Economic Studies,2026-11-26,https://doi.org/10.1093/restud/rdag130,Published
+Fine Stratification of Survey Experiments,Max Cytrynbaum,10.1093/restud/rdag131,Review of Economic Studies,2026-11-25,https://doi.org/10.1093/restud/rdag131,Published
+The Labor Demand and Labor Supply Channels of Monetary Policy,Sebastian Graves;Christopher Huckfeldt;Eric T Swanson,10.1093/restud/rdag132,Review of Economic Studies,2026-11-25,https://doi.org/10.1093/restud/rdag132,Published
+Limits of Disclosure in Search Markets,Raphael Boleslavsky;Silvana Krasteva,10.1093/restud/rdag129,Review of Economic Studies,2026-11-23,https://doi.org/10.1093/restud/rdag129,Published
+Taxing Homeowners Who Can't or Won't Borrow,Francis Wong,10.1093/restud/rdag127,Review of Economic Studies,2026-11-23,https://doi.org/10.1093/restud/rdag127,Published
+From Design to Disclosure,S Nageeb Ali;Andreas Kleiner;Kun Zhang,10.1093/restud/rdag125,Review of Economic Studies,2026-11-18,https://doi.org/10.1093/restud/rdag125,Published
+Meritocracy and Homophily in Collegial Organizations,Paul-Henri Moisson;Jean Tirole,10.1093/restud/rdag122,Review of Economic Studies,2026-11-17,https://doi.org/10.1093/restud/rdag122,Published
+"Daddy’s Girl: Daughters, Managerial Decisions, and Gender Inequality",Maddalena Ronchi;Nina Smith,10.1093/restud/rdag096,Review of Economic Studies,2026-11-13,https://doi.org/10.1093/restud/rdag096,Published
+Aspiring to a Better Future: Can a Simple Psychological Intervention Reduce Poverty?,Kate Orkin;Robert Garlick;Mahreen Mahmud;Richard Sedlmayr;Johannes Haushofer;Stefan Dercon,10.1093/restud/rdag100,Review of Economic Studies,2026-11-13,https://doi.org/10.1093/restud/rdag100,Published
+Competition in Markups: A Theory of the Lerner Index in Networks and General Equilibrium,Lingxuan Wu,10.1093/restud/rdag123,Review of Economic Studies,2026-11-11,https://doi.org/10.1093/restud/rdag123,Published
+The Impact of Commercial Real Estate Regulations on U.S. Output,Fil Babalievsky;Kyle F Herkenhoff;Lee E Ohanian;Edward C Prescott,10.1093/restud/rdag121,Review of Economic Studies,2026-11-11,https://doi.org/10.1093/restud/rdag121,Published
+Fertility and Family Leave Policies in Germany: Optimal Policy Design in a Dynamic Framework,Hanna Wang,10.1093/restud/rdag124,Review of Economic Studies,2026-11-10,https://doi.org/10.1093/restud/rdag124,Published
+"Designing Low Emission Zones: Theory and Evidence -- by Nano Barahona, Natalia Fabra, Imelda, Juan-Pablo Montero",,,NBER,,https://www.nber.org/papers/w36037#fromrss,WP
+"Five Facts About Stablecoins -- by Lin William Cong, Gordon Y. Liao, Eswar S. Prasad, Tony Zhang",,,NBER,,https://www.nber.org/papers/w36038#fromrss,WP
+"Democratizing Venture Capital: Tax Incentives and the Geographic Expansion of Startup Investing -- by Murillo Campello, Guilherme Junqueira",,,NBER,,https://www.nber.org/papers/w36039#fromrss,WP
+"The Emergence of a National Capital Market,1870–1940 -- by Pawel Janas",,,NBER,,https://www.nber.org/papers/w36040#fromrss,WP
+"Does Treating Addiction Rebuild Lives? Evidence from Buprenorphine -- by Sarah Eichmeyer, Aljoscha Janssen, Jonathan Zhang",,,NBER,,https://www.nber.org/papers/w36041#fromrss,WP
+"The Effects of Private Plan Subsidies on Enrollment: Evidence from Medicare Advantage -- by Paul D. Jacobs, Timothy J. Layton",,,NBER,,https://www.nber.org/papers/w36042#fromrss,WP
+"Mental Models of Fiscal Policy -- by Francesco Bianchi, Era Dabla-Norris, Radhika Goyal, Victoria Haver, Salma Khalid",,,NBER,,https://www.nber.org/papers/w36043#fromrss,WP
+"Beyond Publication Bias: Characterizing and Understanding Missing Results in Economics -- by Fernando Hoces de la Guardia, Edward Miguel, Gufran Pathan, Akash Shaji, Viviane Helena Silva da Rocha, Erik Ø. Sørensen, Bertil Tungodden",,,NBER,,https://www.nber.org/papers/w36044#fromrss,WP
+"How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 -- by Myra Mohnen, Joshua S. Gans",,,NBER,,https://www.nber.org/papers/w36045#fromrss,WP
+"Valuing the Cost of Incomplete Global Markets -- by Karen K. Lewis, Edith X. Liu",,,NBER,,https://www.nber.org/papers/w36046#fromrss,WP
+"Regret, Survival Beliefs, and Retirement Recommendations -- by Abigail Hurwitz, Olivia S. Mitchell",,,NBER,,https://www.nber.org/papers/w36047#fromrss,WP
+"Are Revealed Preferences All You Need for AI Alignment? -- by Joshua S. Gans, Richard T. Holden",,,NBER,,https://www.nber.org/papers/w36048#fromrss,WP
+"Bureaucratic Rigidity and Battle Outcomes: Evidence from Military Logistics in the Ming Dynasty -- by Jingjing Chen, Jianlei Han, Shing-Yi Wang, Yongxiang Wang",,,NBER,,https://www.nber.org/papers/w36049#fromrss,WP
+"Past Automation and Future AI: How Weak Links Tame the Growth Explosion -- by Charles I. Jones, Christopher Tonetti",,,NBER,,https://www.nber.org/papers/w36050#fromrss,WP
+"Climate Risk, Real Estate, and Property Insurance -- by Benjamin L. Collier, Benjamin J. Keys, Philip Mulder",,,NBER,,https://www.nber.org/papers/w36051#fromrss,WP
+"Long-run Uncovered Interest Parity in Emerging Markets -- by Alessandro Rebucci, Sinem Yagmur Toraman, Giorgio Valente, Nicolò Capirone",,,NBER,,https://www.nber.org/papers/w36052#fromrss,WP
+"Shrink Responsibly: Empirical Bayes in Economics -- by Peter Hull, Michal Kolesár",,,NBER,,https://www.nber.org/papers/w36053#fromrss,WP
+"Mortality Effects of the 2025 US Aid Freeze: Evidence from Zambia -- by Torsten Figueiredo Walter, Dean Karlan, Niclas Moneke, Ana Radu, Khozya Zyambo",,,NBER,,https://www.nber.org/papers/w36054#fromrss,WP
+"Are Republicans and Democrats Different Taxpayers? Evidence From Property Tax Appeals -- by Brad C. Nathan, Ricardo Perez-Truglia, Alejandro Zentner",,,NBER,,https://www.nber.org/papers/w36055#fromrss,WP
+"Chips & Tokens at the Fault Lines: Two Stacks in One Fragmenting World -- by Fabio Natalucci, Alessandro Rebucci",,,NBER,,https://www.nber.org/papers/w36056#fromrss,WP
+"CFOs Meet LLMs -- by John R. Graham, Campbell R. Harvey, Manish Jha",,,NBER,,https://www.nber.org/papers/w36057#fromrss,WP
+"Beyond the First Best: Welfare and OPEC Market Power -- by John Asker, Allan Collard-Wexler, Charlotte De Cannière, Jan De Loecker",,,NBER,,https://www.nber.org/papers/w36058#fromrss,WP
+"Supply-Side Drivers of Long-Acting Reversible Contraceptives: Evidence from Medicaid Beneficiaries -- by Maya Rossin-Slater, Natalia Serna, Lin-Tung Tsai",,,NBER,,https://www.nber.org/papers/w36059#fromrss,WP
+"Light Pollution: Effects on Sleep, Work, and Mental Health -- by Joan Costa-i-Font, Janet Currie, Soodeh Saberian",,,NBER,,https://www.nber.org/papers/w36060#fromrss,WP
